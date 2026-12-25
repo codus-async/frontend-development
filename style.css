@@ -1,0 +1,30 @@
+#main-heading {
+  color: aqua;
+}
+
+#heading-two,
+#main-heading {
+  font-size: 40px;
+}
+
+#paragraph-to-style {
+  color: red;
+}
+
+.link {
+  color: aqua;
+}
+
+.to-be-borderd {
+  /* border: 1px dotted red; */
+  border-style: solid;
+  border-color: red;
+  border-width: 1px;
+
+  padding-left: 12px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-right: 12px;
+
+  padding: 12px 12px 12px 12px;
+}
