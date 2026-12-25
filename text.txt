@@ -1,0 +1,24 @@
+HTML CLASSWORK – 01
+Task: Build a Personal Profile Webpage
+
+Create a webpage that introduces you to someone visiting your website for the first time.
+
+Your webpage must meet the following requirements:
+1. Create a complete HTML document with the correct document structure.
+2. Set the webpage title to My Personal Profile.
+3. Display your full name as the main heading.
+4. Add at least five other headings using different heading levels (h2 to h6).
+5. Write at least six paragraphs describing yourself, your education, skills, hobbies, interests and future goals.
+6. Use at least four different HTML attributes, including id, class, title and style.
+7. Change the background colour of the webpage.
+8. Apply different text colours to your headings and paragraphs.
+9. Centre-align at least two headings.
+10. Apply different font sizes and font families to your text.
+11. Give at least one heading a background colour.
+12. Experiment with different text alignment styles.
+Instructions:
+- Write all your code in a file named index.html.
+- Use only the HTML elements and attributes taught in class.
+- All styling must be done using inline CSS with the style attribute.
+- Do not use external CSS, CSS style blocks, images, links, lists or sections.
+- Make your webpage neat, readable and creative.
